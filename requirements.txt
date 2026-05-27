@@ -1,0 +1,26 @@
+# 核心 RAG
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-huggingface>=0.1.0
+
+# 向量检索
+faiss-cpu>=1.8.0
+rank-bm25>=0.2.2
+sentence-transformers>=3.0.0
+
+# LLM
+dashscope>=1.20.0
+openai>=1.0.0
+
+# UI
+streamlit>=1.36.0
+
+# 数据处理
+pandas>=2.1.0
+jieba>=0.42.1
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+
+# 工具
+tqdm>=4.66.0
+loguru>=0.7.2
